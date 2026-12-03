@@ -1,0 +1,1 @@
+This file is used for testing GitHub MCP pull_request_review_write.
