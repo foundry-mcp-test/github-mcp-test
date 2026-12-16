@@ -1,3 +1,0 @@
-GitHub MCP update_pull_request_branch validation.
-This file is created on the base branch.
-Test ID: update-001
